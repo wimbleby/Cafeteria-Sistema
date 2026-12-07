@@ -1,9 +1,7 @@
 -- =====================================================================
--- Bon&Bun Coffee — Base de datos "bonbuncoffee" (versión escuela, sin API)
+-- Bon&Bun Coffee — Base de datos
 --
 -- Servidor: MySQL en esta computadora, 127.0.0.1, PUERTO 3306, usuario root.
--- Cómo usarlo: herramientas\2-crear-base-de-datos.bat (pide la contraseña de root)
---              o abrir este archivo en MySQL Workbench y ejecutarlo completo.
 --
 -- Modelo relacional: cada tabla tiene su clave primaria (id), las relaciones
 -- usan claves foráneas (integridad referencial) y las reglas simples se
@@ -20,7 +18,6 @@ USE bonbuncoffee;
 -- =====================================================================
 -- Bon&Bun Coffee — Migración V001: identidad, acceso, sucursales y auditoría
 -- Motor: MySQL 8.0.16 o superior (requiere CHECK y JSON)
--- Codificación: utf8mb4 / utf8mb4_0900_ai_ci
 --
 -- Convenciones:
 --   * Tablas y columnas en snake_case y en español.
@@ -29,9 +26,6 @@ USE bonbuncoffee;
 --   * Los estados se guardan como texto con CHECK (más fácil de ampliar que ENUM).
 --   * No se borran registros con historia: se desactivan (archivo lógico).
 --
--- IMPORTANTE: no edites esta migración una vez aplicada. Si necesitás
--- cambiar el esquema, creá V003__descripcion.sql. El backend guarda el
--- checksum de cada migración y se niega a arrancar si una ya aplicada cambió.
 -- =====================================================================
 
 -- ---------------------------------------------------------------------
