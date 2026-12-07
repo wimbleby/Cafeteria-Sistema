@@ -1,0 +1,134 @@
+[gd_scene format=3 uid="uid://b8j8npf3e4xf0"]
+
+[ext_resource type="Script" uid="uid://lb8lwy5c01jh" path="res://scripts/Pantallas/PantallaInicio.cs" id="1_pantallainicio"]
+[ext_resource type="PackedScene" uid="uid://re3oyfvafvt3" path="res://escenas/componentes/Conejo.tscn" id="2_conejo"]
+
+[node name="PantallaInicio" type="Control" unique_id=2008882790]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_pantallainicio")
+
+[node name="Division" type="HBoxContainer" parent="." unique_id=1714455617]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 0
+
+[node name="Lateral" type="PanelContainer" parent="Division" unique_id=178162986]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(272, 0)
+layout_mode = 2
+theme_type_variation = &"PanelCarbon"
+
+[node name="ColumnaLateral" type="VBoxContainer" parent="Division/Lateral" unique_id=733842069]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="Marca" type="HBoxContainer" parent="Division/Lateral/ColumnaLateral" unique_id=472268781]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="ConejoMarca" parent="Division/Lateral/ColumnaLateral/Marca" unique_id=1918331586 instance=ExtResource("2_conejo")]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(85, 85)
+layout_mode = 2
+
+[node name="NombreMarca" type="Label" parent="Division/Lateral/ColumnaLateral/Marca" unique_id=624857298]
+layout_mode = 2
+theme_type_variation = &"TituloSobreCarbon"
+text = "Bon&Bun"
+
+[node name="DesplazableMenu" type="ScrollContainer" parent="Division/Lateral/ColumnaLateral" unique_id=1519451493]
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="Menu" type="VBoxContainer" parent="Division/Lateral/ColumnaLateral/DesplazableMenu" unique_id=1107607203]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 2
+
+[node name="SeparadorUsuario" type="HSeparator" parent="Division/Lateral/ColumnaLateral" unique_id=507223542]
+modulate = Color(1, 1, 1, 0.25)
+layout_mode = 2
+
+[node name="Usuario" type="VBoxContainer" parent="Division/Lateral/ColumnaLateral" unique_id=987597994]
+layout_mode = 2
+theme_override_constants/separation = 2
+
+[node name="NombreUsuario" type="Label" parent="Division/Lateral/ColumnaLateral/Usuario" unique_id=1369046958]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"TituloSobreCarbon"
+theme_override_font_sizes/font_size = 18
+clip_text = true
+text_overrun_behavior = 3
+
+[node name="DetalleUsuario" type="Label" parent="Division/Lateral/ColumnaLateral/Usuario" unique_id=151254503]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"TextoSobreCarbon"
+theme_override_font_sizes/font_size = 14
+autowrap_mode = 3
+
+[node name="CerrarSesion" type="Button" parent="Division/Lateral/ColumnaLateral" unique_id=1029541176]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"BotonMenu"
+text = "Cerrar sesión"
+alignment = 0
+
+[node name="Salir" type="Button" parent="Division/Lateral/ColumnaLateral" unique_id=466419494]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"BotonMenu"
+text = "Salir de la app"
+alignment = 0
+
+[node name="Cuerpo" type="VBoxContainer" parent="Division" unique_id=249851744]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 0
+
+[node name="BarraSuperior" type="PanelContainer" parent="Division/Cuerpo" unique_id=1785120023]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+theme_type_variation = &"PanelCarbon"
+
+[node name="FilaBarra" type="HBoxContainer" parent="Division/Cuerpo/BarraSuperior" unique_id=1343002122]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="BotonMenuMovil" type="Button" parent="Division/Cuerpo/BarraSuperior/FilaBarra" unique_id=247303711]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"BotonMenu"
+text = "Menú"
+
+[node name="TituloMovil" type="Label" parent="Division/Cuerpo/BarraSuperior/FilaBarra" unique_id=984840021]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"TituloSobreCarbon"
+theme_override_font_sizes/font_size = 20
+clip_text = true
+text_overrun_behavior = 3
+
+[node name="Contenido" type="MarginContainer" parent="Division/Cuerpo" unique_id=1599109783]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/margin_left = 32
+theme_override_constants/margin_top = 32
+theme_override_constants/margin_right = 32
+theme_override_constants/margin_bottom = 32

@@ -1,0 +1,72 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/Secciones/SeccionRoles.cs" id="1_seccionroles"]
+
+[node name="SeccionRoles" type="VBoxContainer"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 16
+script = ExtResource("1_seccionroles")
+
+[node name="Encabezado" type="HBoxContainer" parent="."]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Titulo" type="Label" parent="Encabezado"]
+layout_mode = 2
+text = "Roles y permisos"
+theme_type_variation = &"TituloGrande"
+size_flags_horizontal = 3
+
+[node name="NuevoRol" type="Button" parent="Encabezado"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Nuevo rol"
+
+[node name="Ayuda" type="Label" parent="."]
+layout_mode = 2
+text = "Cada rol agrupa permisos. Solo podés dar o quitar permisos que vos tenés; el superadministrador no se modifica."
+theme_type_variation = &"TextoSecundario"
+autowrap_mode = 3
+
+[node name="Division" type="BoxContainer" parent="."]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 20
+
+[node name="PanelLista" type="PanelContainer" parent="Division"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"TarjetaPlana"
+custom_minimum_size = Vector2(280.0, 0.0)
+
+[node name="DesplazableLista" type="ScrollContainer" parent="Division/PanelLista"]
+layout_mode = 2
+horizontal_scroll_mode = 0
+
+[node name="ListaRoles" type="VBoxContainer" parent="Division/PanelLista/DesplazableLista"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 4
+
+[node name="PanelDetalle" type="PanelContainer" parent="Division"]
+layout_mode = 2
+theme_type_variation = &"TarjetaPlana"
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="DesplazableDetalle" type="ScrollContainer" parent="Division/PanelDetalle"]
+layout_mode = 2
+horizontal_scroll_mode = 0
+
+[node name="Detalle" type="VBoxContainer" parent="Division/PanelDetalle/DesplazableDetalle"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 14

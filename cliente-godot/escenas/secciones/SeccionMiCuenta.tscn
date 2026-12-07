@@ -1,0 +1,238 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/Secciones/SeccionMiCuenta.cs" id="1_seccionmicuenta"]
+
+[node name="SeccionMiCuenta" type="ScrollContainer"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+horizontal_scroll_mode = 0
+script = ExtResource("1_seccionmicuenta")
+
+[node name="Columna" type="VBoxContainer" parent="."]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 20
+
+[node name="Titulo" type="Label" parent="Columna"]
+layout_mode = 2
+text = "Mi cuenta"
+theme_type_variation = &"TituloGrande"
+
+[node name="TarjetaDatos" type="PanelContainer" parent="Columna"]
+layout_mode = 2
+theme_type_variation = &"Tarjeta"
+
+[node name="ColDatos" type="VBoxContainer" parent="Columna/TarjetaDatos"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="TituloDatos" type="Label" parent="Columna/TarjetaDatos/ColDatos"]
+layout_mode = 2
+text = "Tus datos"
+theme_type_variation = &"Titulo"
+
+[node name="Datos" type="GridContainer" parent="Columna/TarjetaDatos/ColDatos"]
+unique_name_in_owner = true
+layout_mode = 2
+columns = 2
+theme_override_constants/h_separation = 24
+theme_override_constants/v_separation = 10
+
+[node name="EditarDatos" type="Button" parent="Columna/TarjetaDatos/ColDatos"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Editar mis datos"
+theme_type_variation = &"BotonSecundario"
+size_flags_horizontal = 0
+
+[node name="TarjetaGustos" type="PanelContainer" parent="Columna"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"Tarjeta"
+visible = false
+
+[node name="ColGustos" type="VBoxContainer" parent="Columna/TarjetaGustos"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="TituloGustos" type="Label" parent="Columna/TarjetaGustos/ColGustos"]
+layout_mode = 2
+text = "Cómo te gusta"
+theme_type_variation = &"Titulo"
+
+[node name="AyudaGustos" type="Label" parent="Columna/TarjetaGustos/ColGustos"]
+layout_mode = 2
+text = "Tus preferencias quedan marcadas cuando armás un pedido. Podés cambiarlas cuando quieras."
+theme_type_variation = &"TextoSecundario"
+autowrap_mode = 3
+
+[node name="Preferencias" type="VBoxContainer" parent="Columna/TarjetaGustos/ColGustos"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="TituloFavoritos" type="Label" parent="Columna/TarjetaGustos/ColGustos"]
+layout_mode = 2
+text = "Mis favoritos"
+theme_type_variation = &"Subtitulo"
+
+[node name="Favoritos" type="VBoxContainer" parent="Columna/TarjetaGustos/ColGustos"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="TarjetaDirecciones" type="PanelContainer" parent="Columna"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"Tarjeta"
+visible = false
+
+[node name="ColDirecciones" type="VBoxContainer" parent="Columna/TarjetaDirecciones"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="TituloDirecciones" type="Label" parent="Columna/TarjetaDirecciones/ColDirecciones"]
+layout_mode = 2
+text = "Mis direcciones"
+theme_type_variation = &"Titulo"
+
+[node name="AyudaDirecciones" type="Label" parent="Columna/TarjetaDirecciones/ColDirecciones"]
+layout_mode = 2
+text = "Para pedir delivery. Las ubicamos en el mapa al guardarlas para saber si llega y cuánto cuesta el envío."
+theme_type_variation = &"TextoSecundario"
+autowrap_mode = 3
+
+[node name="Direcciones" type="VBoxContainer" parent="Columna/TarjetaDirecciones/ColDirecciones"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="NuevaDireccion" type="Button" parent="Columna/TarjetaDirecciones/ColDirecciones"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Agregar dirección"
+theme_type_variation = &"BotonSecundario"
+size_flags_horizontal = 0
+
+[node name="TarjetaSeguridad" type="PanelContainer" parent="Columna"]
+layout_mode = 2
+theme_type_variation = &"Tarjeta"
+
+[node name="ColSeguridad" type="VBoxContainer" parent="Columna/TarjetaSeguridad"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="TituloSeguridad" type="Label" parent="Columna/TarjetaSeguridad/ColSeguridad"]
+layout_mode = 2
+text = "Seguridad"
+theme_type_variation = &"Titulo"
+
+[node name="UltimoAcceso" type="Label" parent="Columna/TarjetaSeguridad/ColSeguridad"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"TextoSecundario"
+autowrap_mode = 3
+
+[node name="CambiarPassword" type="Button" parent="Columna/TarjetaSeguridad/ColSeguridad"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Cambiar contraseña"
+theme_type_variation = &"BotonSecundario"
+size_flags_horizontal = 0
+
+[node name="TarjetaPrivacidad" type="PanelContainer" parent="Columna"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"Tarjeta"
+visible = false
+
+[node name="ColPrivacidad" type="VBoxContainer" parent="Columna/TarjetaPrivacidad"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="TituloPrivacidad" type="Label" parent="Columna/TarjetaPrivacidad/ColPrivacidad"]
+layout_mode = 2
+text = "Tus datos personales"
+theme_type_variation = &"Titulo"
+
+[node name="AyudaPrivacidad" type="Label" parent="Columna/TarjetaPrivacidad/ColPrivacidad"]
+layout_mode = 2
+text = "Podés descargar todo lo que Bon&Bun guarda sobre vos, o eliminar tu cuenta. Al eliminarla se borran tus datos personales y no se puede deshacer."
+theme_type_variation = &"TextoSecundario"
+autowrap_mode = 3
+
+[node name="BotonesPrivacidad" type="HFlowContainer" parent="Columna/TarjetaPrivacidad/ColPrivacidad"]
+layout_mode = 2
+theme_override_constants/h_separation = 12
+theme_override_constants/v_separation = 10
+
+[node name="DescargarDatos" type="Button" parent="Columna/TarjetaPrivacidad/ColPrivacidad/BotonesPrivacidad"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Descargar mis datos"
+theme_type_variation = &"BotonSecundario"
+
+[node name="EliminarCuenta" type="Button" parent="Columna/TarjetaPrivacidad/ColPrivacidad/BotonesPrivacidad"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Eliminar mi cuenta"
+theme_type_variation = &"BotonPeligro"
+
+[node name="TarjetaPreferencias" type="PanelContainer" parent="Columna"]
+layout_mode = 2
+theme_type_variation = &"Tarjeta"
+
+[node name="ColPreferencias" type="VBoxContainer" parent="Columna/TarjetaPreferencias"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="TituloPreferencias" type="Label" parent="Columna/TarjetaPreferencias/ColPreferencias"]
+layout_mode = 2
+text = "Preferencias de este dispositivo"
+theme_type_variation = &"Titulo"
+
+[node name="ReducirAnimaciones" type="CheckBox" parent="Columna/TarjetaPreferencias/ColPreferencias"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Reducir animaciones"
+
+[node name="AyudaAnimaciones" type="Label" parent="Columna/TarjetaPreferencias/ColPreferencias"]
+layout_mode = 2
+text = "Quita los movimientos decorativos (útil si te marean o si el equipo es lento)."
+theme_type_variation = &"TextoSecundario"
+autowrap_mode = 3
+
+[node name="CampoPantalla" type="VBoxContainer" parent="Columna/TarjetaPreferencias/ColPreferencias"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="PantallaCompleta" type="CheckBox" parent="Columna/TarjetaPreferencias/ColPreferencias/CampoPantalla"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Pantalla completa"
+
+[node name="AyudaPantalla" type="Label" parent="Columna/TarjetaPreferencias/ColPreferencias/CampoPantalla"]
+layout_mode = 2
+text = "También podés alternarla con F11. A pantalla completa, para cerrar la app usá «Salir de la app» en el menú."
+theme_type_variation = &"TextoSecundario"
+autowrap_mode = 3
+
+[node name="CampoTamano" type="VBoxContainer" parent="Columna/TarjetaPreferencias/ColPreferencias"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="EtiquetaTamano" type="Label" parent="Columna/TarjetaPreferencias/ColPreferencias/CampoTamano"]
+layout_mode = 2
+text = "Tamaño del texto y los botones"
+theme_type_variation = &"EtiquetaCampo"
+
+[node name="TamanoInterfaz" type="OptionButton" parent="Columna/TarjetaPreferencias/ColPreferencias/CampoTamano"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(240.0, 46.0)
+size_flags_horizontal = 0

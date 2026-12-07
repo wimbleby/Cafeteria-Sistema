@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Lógica del sistema Bon&Bun Coffee (sin API):
+         Entidades/  clases de las cosas del negocio (Usuario, Pedido, Producto...)
+         Control/    clases control que usan las pantallas (controlPedidos, controlCaja...)
+         Modelo/     clases modelo que hablan con MySQL (Conexion, modeloUsuarios, modeloPedidos...)
+       La app de Godot (vista) usa esta biblioteca directamente. -->
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>BonBun</RootNamespace>
+    <Company>Bon&amp;Bun Coffee</Company>
+    <Product>Sistema de Gestión Integral Bon&amp;Bun Coffee (versión escuela)</Product>
+    <Version>1.0.0</Version>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- MySql.Data (Connector/NET de Oracle), la misma librería que se usa en clase. -->
+    <PackageReference Include="MySql.Data" Version="8.4.0" />
+    <!-- MySql.Data trae una versión de 2017 de esta librería que falla cuando .NET corre dentro de
+         otro programa (como Godot): "The type initializer for ReplicationManager threw an exception".
+         La versión 8 funciona en ese caso. -->
+    <PackageReference Include="System.Configuration.ConfigurationManager" Version="8.0.1" />
+  </ItemGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="BonBun.Pruebas" />
+  </ItemGroup>
+</Project>

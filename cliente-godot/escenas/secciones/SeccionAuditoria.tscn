@@ -1,0 +1,84 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/Secciones/SeccionAuditoria.cs" id="1_seccionauditoria"]
+
+[node name="SeccionAuditoria" type="VBoxContainer"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 16
+script = ExtResource("1_seccionauditoria")
+
+[node name="Titulo" type="Label" parent="."]
+layout_mode = 2
+text = "Auditoría"
+theme_type_variation = &"TituloGrande"
+
+[node name="Ayuda" type="Label" parent="."]
+layout_mode = 2
+text = "Registro de operaciones sensibles. No se puede modificar ni borrar."
+theme_type_variation = &"TextoSecundario"
+autowrap_mode = 3
+
+[node name="Filtros" type="HFlowContainer" parent="."]
+layout_mode = 2
+theme_override_constants/h_separation = 12
+theme_override_constants/v_separation = 10
+
+[node name="Accion" type="OptionButton" parent="Filtros"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(260.0, 46.0)
+
+[node name="Resultado" type="OptionButton" parent="Filtros"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(190.0, 46.0)
+
+[node name="Actualizar" type="Button" parent="Filtros"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Actualizar"
+theme_type_variation = &"BotonSecundario"
+
+[node name="Resultados" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"TextoSecundario"
+
+[node name="Lista" type="ScrollContainer" parent="."]
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="Filas" type="VBoxContainer" parent="Lista"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+
+[node name="Paginacion" type="HBoxContainer" parent="."]
+unique_name_in_owner = true
+layout_mode = 2
+alignment = 1
+theme_override_constants/separation = 12
+
+[node name="Anterior" type="Button" parent="Paginacion"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Anterior"
+theme_type_variation = &"BotonSecundario"
+
+[node name="EtiquetaPagina" type="Label" parent="Paginacion"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"TextoSecundario"
+
+[node name="Siguiente" type="Button" parent="Paginacion"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Siguiente"
+theme_type_variation = &"BotonSecundario"

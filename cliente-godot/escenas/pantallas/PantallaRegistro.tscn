@@ -1,0 +1,338 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/Pantallas/PantallaRegistro.cs" id="1_pantallaregistro"]
+[ext_resource type="PackedScene" path="res://escenas/componentes/Conejo.tscn" id="2_conejo"]
+
+[node name="PantallaRegistro" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_pantallaregistro")
+
+[node name="Desplazable" type="ScrollContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+horizontal_scroll_mode = 0
+
+[node name="Centro" type="CenterContainer" parent="Desplazable"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="MargenTarjeta" type="MarginContainer" parent="Desplazable/Centro"]
+layout_mode = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 16
+
+[node name="Tarjeta" type="PanelContainer" parent="Desplazable/Centro/MargenTarjeta"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"Tarjeta"
+custom_minimum_size = Vector2(540.0, 0.0)
+
+[node name="Formulario" type="VBoxContainer" parent="Desplazable/Centro/MargenTarjeta/Tarjeta"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="Encabezado" type="HBoxContainer" parent="Desplazable/Centro/MargenTarjeta/Tarjeta/Formulario"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Conejo" parent="Desplazable/Centro/MargenTarjeta/Tarjeta/Formulario/Encabezado" instance=ExtResource("2_conejo")]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(104.0, 95.0)
+size_flags_vertical = 4
+
+[node name="Textos" type="VBoxContainer" parent="Desplazable/Centro/MargenTarjeta/Tarjeta/Formulario/Encabezado"]
+layout_mode = 2
+size_flags_horizontal = 3
+alignment = 1
+theme_override_constants/separation = 4
+
+[node name="Titulo" type="Label" parent="Desplazable/Centro/MargenTarjeta/Tarjeta/Formulario/Encabezado/Textos"]
+layout_mode = 2
+text = "Creá tu cuenta"
+theme_type_variation = &"TituloGrande"
+
+[node name="Bajada" type="Label" parent="Desplazable/Centro/MargenTarjeta/Tarjeta/Formulario/Encabezado/Textos"]
+layout_mode = 2
+text = "Sumá puntos con cada compra y guardá tus favoritos."
+theme_type_variation = &"TextoSecundario"
+autowrap_mode = 3
+
+[node name="FilaNombre" type="HBoxContainer" parent="Desplazable/Centro/MargenTarjeta/Tarjeta/Formulario"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="CampoNombre" type="VBoxContainer" parent="Desplazable/Centro/MargenTarjeta/Tarjeta/Formulario/FilaNombre"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 6
+
+[node name="EtiquetaNombre" type="Label" parent="Desplazable/Centro/MargenTarjeta/Tarjeta/Formulario/FilaNombre/CampoNombre"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Nombre"
+theme_type_variation = &"EtiquetaCampo"
+
+[node name="Nombre" type="LineEdit" parent="Desplazable/Centro/MargenTarjeta/Tarjeta/Formulario/FilaNombre/CampoNombre"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(0.0, 46.0)
+
+[node name="ErrorNombre" type="Label" parent="Desplazable/Centro/MargenTarjeta/Tarjeta/Formulario/FilaNombre/CampoNombre"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"TextoError"
+visible = false
+autowrap_mode = 3
+
+[node name="CampoApellido" type="VBoxContainer" parent="Desplazable/Centro/MargenTarjeta/Tarjeta/Formulario/FilaNombre"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 6
+
+[node name="EtiquetaApellido" type="Label" parent="Desplazable/Centro/MargenTarjeta/Tarjeta/Formulario/FilaNombre/CampoApellido"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Apellido"
+theme_type_variation = &"EtiquetaCampo"
+
+[node name="Apellido" type="LineEdit" parent="Desplazable/Centro/MargenTarjeta/Tarjeta/Formulario/FilaNombre/CampoApellido"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(0.0, 46.0)
+
+[node name="ErrorApellido" type="Label" parent="Desplazable/Centro/MargenTarjeta/Tarjeta/Formulario/FilaNombre/CampoApellido"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"TextoError"
+visible = false
+autowrap_mode = 3
+
+[node name="CampoApodo" type="VBoxContainer" parent="Desplazable/Centro/MargenTarjeta/Tarjeta/Formulario"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="EtiquetaApodo" type="Label" parent="Desplazable/Centro/MargenTarjeta/Tarjeta/Formulario/CampoApodo"]
+layout_mode = 2
+text = "¿Cómo te gusta que te digan? (opcional)"
+theme_type_variation = &"EtiquetaCampo"
+
+[node name="Apodo" type="LineEdit" parent="Desplazable/Centro/MargenTarjeta/Tarjeta/Formulario/CampoApodo"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(0.0, 46.0)
+placeholder_text = "Tu apodo, por ejemplo Lu"
+max_length = 30
+
+[node name="AyudaApodo" type="Label" parent="Desplazable/Centro/MargenTarjeta/Tarjeta/Formulario/CampoApodo"]
+layout_mode = 2
+text = "Lo usamos para saludarte en la app."
+theme_type_variation = &"TextoSecundario"
+autowrap_mode = 3
+
+[node name="ErrorApodo" type="Label" parent="Desplazable/Centro/MargenTarjeta/Tarjeta/Formulario/CampoApodo"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"TextoError"
+visible = false
+autowrap_mode = 3
+
+[node name="CampoEmail" type="VBoxContainer" parent="Desplazable/Centro/MargenTarjeta/Tarjeta/Formulario"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 6
+
+[node name="EtiquetaEmail" type="Label" parent="Desplazable/Centro/MargenTarjeta/Tarjeta/Formulario/CampoEmail"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Email"
+theme_type_variation = &"EtiquetaCampo"
+
+[node name="Email" type="LineEdit" parent="Desplazable/Centro/MargenTarjeta/Tarjeta/Formulario/CampoEmail"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(0.0, 46.0)
+placeholder_text = "nombre@ejemplo.com"
+virtual_keyboard_type = 5
+
+[node name="ErrorEmail" type="Label" parent="Desplazable/Centro/MargenTarjeta/Tarjeta/Formulario/CampoEmail"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"TextoError"
+visible = false
+autowrap_mode = 3
+
+[node name="CampoTelefono" type="VBoxContainer" parent="Desplazable/Centro/MargenTarjeta/Tarjeta/Formulario"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 6
+
+[node name="EtiquetaTelefono" type="Label" parent="Desplazable/Centro/MargenTarjeta/Tarjeta/Formulario/CampoTelefono"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Teléfono (opcional)"
+theme_type_variation = &"EtiquetaCampo"
+
+[node name="Telefono" type="LineEdit" parent="Desplazable/Centro/MargenTarjeta/Tarjeta/Formulario/CampoTelefono"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(0.0, 46.0)
+placeholder_text = "+54 291 555-1234"
+virtual_keyboard_type = 3
+
+[node name="ErrorTelefono" type="Label" parent="Desplazable/Centro/MargenTarjeta/Tarjeta/Formulario/CampoTelefono"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"TextoError"
+visible = false
+autowrap_mode = 3
+
+[node name="CampoNacimiento" type="VBoxContainer" parent="Desplazable/Centro/MargenTarjeta/Tarjeta/Formulario"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="EtiquetaNacimiento" type="Label" parent="Desplazable/Centro/MargenTarjeta/Tarjeta/Formulario/CampoNacimiento"]
+layout_mode = 2
+text = "Fecha de nacimiento (opcional)"
+theme_type_variation = &"EtiquetaCampo"
+
+[node name="Nacimiento" type="LineEdit" parent="Desplazable/Centro/MargenTarjeta/Tarjeta/Formulario/CampoNacimiento"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(0.0, 46.0)
+placeholder_text = "DD/MM/AAAA"
+virtual_keyboard_type = 1
+
+[node name="AyudaNacimiento" type="Label" parent="Desplazable/Centro/MargenTarjeta/Tarjeta/Formulario/CampoNacimiento"]
+layout_mode = 2
+text = "Solo la usamos para tu beneficio de cumpleaños, si aceptás recibir novedades."
+theme_type_variation = &"TextoSecundario"
+autowrap_mode = 3
+
+[node name="ErrorNacimiento" type="Label" parent="Desplazable/Centro/MargenTarjeta/Tarjeta/Formulario/CampoNacimiento"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"TextoError"
+visible = false
+autowrap_mode = 3
+
+[node name="CampoPassword" type="VBoxContainer" parent="Desplazable/Centro/MargenTarjeta/Tarjeta/Formulario"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="EtiquetaPassword" type="Label" parent="Desplazable/Centro/MargenTarjeta/Tarjeta/Formulario/CampoPassword"]
+layout_mode = 2
+text = "Contraseña"
+theme_type_variation = &"EtiquetaCampo"
+
+[node name="Password" type="LineEdit" parent="Desplazable/Centro/MargenTarjeta/Tarjeta/Formulario/CampoPassword"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(0.0, 46.0)
+placeholder_text = "Al menos 8 caracteres, con letras y números"
+secret = true
+virtual_keyboard_type = 6
+
+[node name="Requisitos" type="VBoxContainer" parent="Desplazable/Centro/MargenTarjeta/Tarjeta/Formulario/CampoPassword"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 2
+
+[node name="ErrorPassword" type="Label" parent="Desplazable/Centro/MargenTarjeta/Tarjeta/Formulario/CampoPassword"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"TextoError"
+visible = false
+autowrap_mode = 3
+
+[node name="CampoRepetir" type="VBoxContainer" parent="Desplazable/Centro/MargenTarjeta/Tarjeta/Formulario"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 6
+
+[node name="EtiquetaRepetir" type="Label" parent="Desplazable/Centro/MargenTarjeta/Tarjeta/Formulario/CampoRepetir"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Repetí la contraseña"
+theme_type_variation = &"EtiquetaCampo"
+
+[node name="Repetir" type="LineEdit" parent="Desplazable/Centro/MargenTarjeta/Tarjeta/Formulario/CampoRepetir"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(0.0, 46.0)
+secret = true
+virtual_keyboard_type = 6
+
+[node name="ErrorRepetir" type="Label" parent="Desplazable/Centro/MargenTarjeta/Tarjeta/Formulario/CampoRepetir"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"TextoError"
+visible = false
+autowrap_mode = 3
+
+[node name="Comunicaciones" type="CheckBox" parent="Desplazable/Centro/MargenTarjeta/Tarjeta/Formulario"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Quiero recibir novedades y promociones"
+
+[node name="FilaTerminos" type="HBoxContainer" parent="Desplazable/Centro/MargenTarjeta/Tarjeta/Formulario"]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="Terminos" type="CheckBox" parent="Desplazable/Centro/MargenTarjeta/Tarjeta/Formulario/FilaTerminos"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Acepto los términos y la política de privacidad"
+
+[node name="LeerTerminos" type="Button" parent="Desplazable/Centro/MargenTarjeta/Tarjeta/Formulario/FilaTerminos"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Leer"
+theme_type_variation = &"BotonEnlace"
+
+[node name="ErrorTerminos" type="Label" parent="Desplazable/Centro/MargenTarjeta/Tarjeta/Formulario"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"TextoError"
+visible = false
+autowrap_mode = 3
+
+[node name="AvisoError" type="PanelContainer" parent="Desplazable/Centro/MargenTarjeta/Tarjeta/Formulario"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"AvisoError"
+visible = false
+
+[node name="TextoError" type="Label" parent="Desplazable/Centro/MargenTarjeta/Tarjeta/Formulario/AvisoError"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"TextoError"
+autowrap_mode = 3
+
+[node name="Botones" type="HBoxContainer" parent="Desplazable/Centro/MargenTarjeta/Tarjeta/Formulario"]
+layout_mode = 2
+alignment = 2
+theme_override_constants/separation = 12
+
+[node name="Volver" type="Button" parent="Desplazable/Centro/MargenTarjeta/Tarjeta/Formulario/Botones"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Volver"
+theme_type_variation = &"BotonSecundario"
+
+[node name="Crear" type="Button" parent="Desplazable/Centro/MargenTarjeta/Tarjeta/Formulario/Botones"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Crear cuenta"

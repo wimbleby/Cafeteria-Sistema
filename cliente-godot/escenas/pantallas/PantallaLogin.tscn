@@ -1,0 +1,220 @@
+[gd_scene format=3 uid="uid://ckbubfcmgmpee"]
+
+[ext_resource type="Script" uid="uid://bht6bb1xswj5n" path="res://scripts/Pantallas/PantallaLogin.cs" id="1_pantallalogin"]
+[ext_resource type="PackedScene" uid="uid://re3oyfvafvt3" path="res://escenas/componentes/Conejo.tscn" id="2_conejo"]
+
+[node name="PantallaLogin" type="Control" unique_id=1163123982]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_pantallalogin")
+
+[node name="Division" type="HBoxContainer" parent="." unique_id=2066803083]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 0
+
+[node name="PanelMarca" type="PanelContainer" parent="Division" unique_id=845263215]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"PanelCarbon"
+
+[node name="ColumnaMarca" type="VBoxContainer" parent="Division/PanelMarca" unique_id=1069871169]
+layout_mode = 2
+theme_override_constants/separation = 18
+alignment = 1
+
+[node name="Conejo" parent="Division/PanelMarca/ColumnaMarca" unique_id=2063504257 instance=ExtResource("2_conejo")]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(450, 450)
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="Marca" type="Label" parent="Division/PanelMarca/ColumnaMarca" unique_id=746068191]
+layout_mode = 2
+theme_type_variation = &"TituloSobreCarbon"
+theme_override_font_sizes/font_size = 50
+text = "Bon&Bun Coffee"
+horizontal_alignment = 1
+
+[node name="Frase" type="Label" parent="Division/PanelMarca/ColumnaMarca" unique_id=1389360506]
+custom_minimum_size = Vector2(340, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_type_variation = &"TextoSobreCarbon"
+text = "Las mejores ideas también necesitan un lugar donde crecer."
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="LadoFormulario" type="ScrollContainer" parent="Division" unique_id=1583094421]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 1.15
+horizontal_scroll_mode = 0
+
+[node name="CentroFormulario" type="CenterContainer" parent="Division/LadoFormulario" unique_id=1802717751]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="MargenTarjeta" type="MarginContainer" parent="Division/LadoFormulario/CentroFormulario" unique_id=2057037557]
+layout_mode = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 16
+
+[node name="Tarjeta" type="PanelContainer" parent="Division/LadoFormulario/CentroFormulario/MargenTarjeta" unique_id=607336978]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(420, 0)
+layout_mode = 2
+theme_type_variation = &"Tarjeta"
+
+[node name="Formulario" type="VBoxContainer" parent="Division/LadoFormulario/CentroFormulario/MargenTarjeta/Tarjeta" unique_id=1053865985]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="ConejoChico" parent="Division/LadoFormulario/CentroFormulario/MargenTarjeta/Tarjeta/Formulario" unique_id=978166270 instance=ExtResource("2_conejo")]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(176, 160)
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="Titulo" type="Label" parent="Division/LadoFormulario/CentroFormulario/MargenTarjeta/Tarjeta/Formulario" unique_id=1607622382]
+layout_mode = 2
+theme_type_variation = &"TituloGrande"
+text = "Iniciá sesión"
+
+[node name="Bajada" type="Label" parent="Division/LadoFormulario/CentroFormulario/MargenTarjeta/Tarjeta/Formulario" unique_id=1544107579]
+layout_mode = 2
+theme_type_variation = &"TextoSecundario"
+text = "Usá el email y la contraseña de tu cuenta Bon&Bun."
+autowrap_mode = 3
+
+[node name="CampoEmail" type="VBoxContainer" parent="Division/LadoFormulario/CentroFormulario/MargenTarjeta/Tarjeta/Formulario" unique_id=796124457]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="EtiquetaEmail" type="Label" parent="Division/LadoFormulario/CentroFormulario/MargenTarjeta/Tarjeta/Formulario/CampoEmail" unique_id=597015960]
+layout_mode = 2
+theme_type_variation = &"EtiquetaCampo"
+text = "Email"
+
+[node name="Email" type="LineEdit" parent="Division/LadoFormulario/CentroFormulario/MargenTarjeta/Tarjeta/Formulario/CampoEmail" unique_id=148207056]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 46)
+layout_mode = 2
+placeholder_text = "nombre@ejemplo.com"
+virtual_keyboard_type = 5
+
+[node name="ErrorEmail" type="Label" parent="Division/LadoFormulario/CentroFormulario/MargenTarjeta/Tarjeta/Formulario/CampoEmail" unique_id=701614779]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+theme_type_variation = &"TextoError"
+autowrap_mode = 3
+
+[node name="CampoPassword" type="VBoxContainer" parent="Division/LadoFormulario/CentroFormulario/MargenTarjeta/Tarjeta/Formulario" unique_id=1014740612]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="EtiquetaPassword" type="Label" parent="Division/LadoFormulario/CentroFormulario/MargenTarjeta/Tarjeta/Formulario/CampoPassword" unique_id=1345601495]
+layout_mode = 2
+theme_type_variation = &"EtiquetaCampo"
+text = "Contraseña"
+
+[node name="FilaPassword" type="HBoxContainer" parent="Division/LadoFormulario/CentroFormulario/MargenTarjeta/Tarjeta/Formulario/CampoPassword" unique_id=1912469656]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Password" type="LineEdit" parent="Division/LadoFormulario/CentroFormulario/MargenTarjeta/Tarjeta/Formulario/CampoPassword/FilaPassword" unique_id=1672612002]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 46)
+layout_mode = 2
+size_flags_horizontal = 3
+placeholder_text = "Tu contraseña"
+virtual_keyboard_type = 6
+secret = true
+
+[node name="VerPassword" type="Button" parent="Division/LadoFormulario/CentroFormulario/MargenTarjeta/Tarjeta/Formulario/CampoPassword/FilaPassword" unique_id=1373010280]
+unique_name_in_owner = true
+layout_mode = 2
+tooltip_text = "Mostrar u ocultar la contraseña"
+theme_type_variation = &"BotonEnlace"
+text = "Mostrar"
+
+[node name="ErrorPassword" type="Label" parent="Division/LadoFormulario/CentroFormulario/MargenTarjeta/Tarjeta/Formulario/CampoPassword" unique_id=273124226]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+theme_type_variation = &"TextoError"
+autowrap_mode = 3
+
+[node name="AvisoError" type="PanelContainer" parent="Division/LadoFormulario/CentroFormulario/MargenTarjeta/Tarjeta/Formulario" unique_id=1934790746]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+theme_type_variation = &"AvisoError"
+
+[node name="TextoError" type="Label" parent="Division/LadoFormulario/CentroFormulario/MargenTarjeta/Tarjeta/Formulario/AvisoError" unique_id=464420879]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"TextoError"
+autowrap_mode = 3
+
+[node name="BotonIngresar" type="Button" parent="Division/LadoFormulario/CentroFormulario/MargenTarjeta/Tarjeta/Formulario" unique_id=1022155303]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+text = "Iniciar sesión"
+
+[node name="BotonOlvido" type="Button" parent="Division/LadoFormulario/CentroFormulario/MargenTarjeta/Tarjeta/Formulario" unique_id=484682379]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 4
+theme_type_variation = &"BotonEnlace"
+text = "¿Olvidaste tu contraseña?"
+
+[node name="Separador" type="HSeparator" parent="Division/LadoFormulario/CentroFormulario/MargenTarjeta/Tarjeta/Formulario" unique_id=1134650054]
+layout_mode = 2
+
+[node name="FilaRegistro" type="HBoxContainer" parent="Division/LadoFormulario/CentroFormulario/MargenTarjeta/Tarjeta/Formulario" unique_id=2004379500]
+layout_mode = 2
+theme_override_constants/separation = 6
+alignment = 1
+
+[node name="Pregunta" type="Label" parent="Division/LadoFormulario/CentroFormulario/MargenTarjeta/Tarjeta/Formulario/FilaRegistro" unique_id=2082222400]
+layout_mode = 2
+theme_type_variation = &"TextoSecundario"
+text = "¿Primera vez en Bon&Bun?"
+
+[node name="BotonRegistro" type="Button" parent="Division/LadoFormulario/CentroFormulario/MargenTarjeta/Tarjeta/Formulario/FilaRegistro" unique_id=2110234125]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"BotonEnlace"
+text = "Creá tu cuenta"
+
+[node name="FilaServidor" type="HBoxContainer" parent="Division/LadoFormulario/CentroFormulario/MargenTarjeta/Tarjeta/Formulario" unique_id=1220702513]
+layout_mode = 2
+theme_override_constants/separation = 6
+alignment = 1
+
+[node name="EtiquetaServidor" type="Label" parent="Division/LadoFormulario/CentroFormulario/MargenTarjeta/Tarjeta/Formulario/FilaServidor" unique_id=172066657]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"TextoSecundario"
+
+[node name="BotonServidor" type="Button" parent="Division/LadoFormulario/CentroFormulario/MargenTarjeta/Tarjeta/Formulario/FilaServidor" unique_id=1349139269]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"BotonEnlace"
+text = "Probar"

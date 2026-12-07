@@ -1,0 +1,16 @@
+<Project Sdk="Godot.NET.Sdk/4.7.2">
+  <!-- App de Bon&Bun Coffee (Godot 4.7 .NET). Si tu editor de Godot es de otra
+       versión 4.x, cambiá el número de arriba por la tuya (ej. Godot.NET.Sdk/4.7.1). -->
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <TargetFramework Condition=" '$(GodotTargetPlatform)' == 'android' ">net9.0</TargetFramework>
+    <EnableDynamicLoading>true</EnableDynamicLoading>
+    <RootNamespace>BonBunCoffee</RootNamespace>
+    <Nullable>enable</Nullable>
+    <LangVersion>12</LangVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- Lógica del sistema: clases control, modelo (MySQL) y entidades. Las pantallas llaman a las clases control. -->
+    <ProjectReference Include="..\logica\BonBun.Logica\BonBun.Logica.csproj" />
+  </ItemGroup>
+</Project>

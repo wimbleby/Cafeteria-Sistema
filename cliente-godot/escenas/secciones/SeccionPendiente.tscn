@@ -1,0 +1,43 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/Secciones/SeccionPendiente.cs" id="1_seccionpendiente"]
+
+[node name="SeccionPendiente" type="VBoxContainer"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 16
+script = ExtResource("1_seccionpendiente")
+
+[node name="Titulo" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"TituloGrande"
+
+[node name="Estado" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"Insignia"
+size_flags_horizontal = 0
+
+[node name="Tarjeta" type="PanelContainer" parent="."]
+layout_mode = 2
+theme_type_variation = &"TarjetaPlana"
+
+[node name="Textos" type="VBoxContainer" parent="Tarjeta"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Descripcion" type="Label" parent="Tarjeta/Textos"]
+unique_name_in_owner = true
+layout_mode = 2
+autowrap_mode = 3
+
+[node name="Nota" type="Label" parent="Tarjeta/Textos"]
+layout_mode = 2
+text = "Esta sección todavía no hace nada: se habilita cuando se termine esa etapa del plan de desarrollo."
+theme_type_variation = &"TextoSecundario"
+autowrap_mode = 3

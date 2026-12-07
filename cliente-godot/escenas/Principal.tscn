@@ -1,0 +1,70 @@
+[gd_scene format=3 uid="uid://lvon5rlvhynm"]
+
+[ext_resource type="Script" uid="uid://bpg88m6ow1vtv" path="res://scripts/Nucleo/Principal.cs" id="1_principal"]
+
+[node name="Principal" type="Control" unique_id=1257155486]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_principal")
+
+[node name="Fondo" type="ColorRect" parent="." unique_id=2024933421]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.968627, 0.945098, 0.960784, 1)
+
+[node name="Contenedor" type="Control" parent="." unique_id=1758088090]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="CapaModal" type="CanvasLayer" parent="." unique_id=2131681170]
+layer = 10
+
+[node name="RaizModal" type="Control" parent="CapaModal" unique_id=1442596074]
+unique_name_in_owner = true
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="CapaAvisos" type="CanvasLayer" parent="." unique_id=919288131]
+layer = 20
+
+[node name="MargenAvisos" type="MarginContainer" parent="CapaAvisos" unique_id=473871699]
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -440.0
+offset_top = -320.0
+grow_horizontal = 0
+grow_vertical = 0
+mouse_filter = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="Avisos" type="VBoxContainer" parent="CapaAvisos/MargenAvisos" unique_id=385975673]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 10
+alignment = 2

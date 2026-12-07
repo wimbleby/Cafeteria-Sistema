@@ -1,0 +1,12 @@
+C:\Users\Cabrita\Desktop\BonBunCoffee-Escuela\logica\BonBun.Logica\bin\Debug\net8.0\BonBun.Logica.deps.json
+C:\Users\Cabrita\Desktop\BonBunCoffee-Escuela\logica\BonBun.Logica\bin\Debug\net8.0\BonBun.Logica.dll
+C:\Users\Cabrita\Desktop\BonBunCoffee-Escuela\logica\BonBun.Logica\bin\Debug\net8.0\BonBun.Logica.pdb
+C:\Users\Cabrita\Desktop\BonBunCoffee-Escuela\logica\BonBun.Logica\obj\Debug\net8.0\BonBun.Logica.csproj.AssemblyReference.cache
+C:\Users\Cabrita\Desktop\BonBunCoffee-Escuela\logica\BonBun.Logica\obj\Debug\net8.0\BonBun.Logica.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Cabrita\Desktop\BonBunCoffee-Escuela\logica\BonBun.Logica\obj\Debug\net8.0\BonBun.Logica.AssemblyInfoInputs.cache
+C:\Users\Cabrita\Desktop\BonBunCoffee-Escuela\logica\BonBun.Logica\obj\Debug\net8.0\BonBun.Logica.AssemblyInfo.cs
+C:\Users\Cabrita\Desktop\BonBunCoffee-Escuela\logica\BonBun.Logica\obj\Debug\net8.0\BonBun.Logica.csproj.CoreCompileInputs.cache
+C:\Users\Cabrita\Desktop\BonBunCoffee-Escuela\logica\BonBun.Logica\obj\Debug\net8.0\BonBun.Logica.dll
+C:\Users\Cabrita\Desktop\BonBunCoffee-Escuela\logica\BonBun.Logica\obj\Debug\net8.0\refint\BonBun.Logica.dll
+C:\Users\Cabrita\Desktop\BonBunCoffee-Escuela\logica\BonBun.Logica\obj\Debug\net8.0\BonBun.Logica.pdb
+C:\Users\Cabrita\Desktop\BonBunCoffee-Escuela\logica\BonBun.Logica\obj\Debug\net8.0\ref\BonBun.Logica.dll

@@ -1,0 +1,90 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/Secciones/SeccionUsuarios.cs" id="1_seccionusuarios"]
+
+[node name="SeccionUsuarios" type="VBoxContainer"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 16
+script = ExtResource("1_seccionusuarios")
+
+[node name="Encabezado" type="HBoxContainer" parent="."]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Titulo" type="Label" parent="Encabezado"]
+layout_mode = 2
+text = "Usuarios"
+theme_type_variation = &"TituloGrande"
+size_flags_horizontal = 3
+
+[node name="Nuevo" type="Button" parent="Encabezado"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Nuevo empleado"
+
+[node name="Filtros" type="HFlowContainer" parent="."]
+layout_mode = 2
+theme_override_constants/h_separation = 12
+theme_override_constants/v_separation = 10
+
+[node name="Busqueda" type="LineEdit" parent="Filtros"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(280.0, 46.0)
+placeholder_text = "Buscar por nombre, email o legajo"
+size_flags_horizontal = 3
+clear_button_enabled = true
+
+[node name="Tipo" type="OptionButton" parent="Filtros"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(170.0, 46.0)
+
+[node name="Estado" type="OptionButton" parent="Filtros"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(170.0, 46.0)
+
+[node name="Resultados" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"TextoSecundario"
+
+[node name="Lista" type="ScrollContainer" parent="."]
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="Filas" type="VBoxContainer" parent="Lista"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+
+[node name="Paginacion" type="HBoxContainer" parent="."]
+unique_name_in_owner = true
+layout_mode = 2
+alignment = 1
+theme_override_constants/separation = 12
+
+[node name="Anterior" type="Button" parent="Paginacion"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Anterior"
+theme_type_variation = &"BotonSecundario"
+
+[node name="EtiquetaPagina" type="Label" parent="Paginacion"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"TextoSecundario"
+
+[node name="Siguiente" type="Button" parent="Paginacion"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Siguiente"
+theme_type_variation = &"BotonSecundario"
